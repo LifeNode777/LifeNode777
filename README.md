@@ -48,13 +48,6 @@ If we want AI to evolve from a parlor trick of statistical imitation into a genu
 
 ---
 
-October 13 2026
- published the concept outline for **"VoidProbe"** the trajectory-geometry fingerprinting pipeline driving the Xeno-Phase-Trajectories (XPT) R&D. This roadmap defines the instrument's operating envelope, detailing the rigorous adversarial and stability stress-tests required to map exactly what it detects and what remains structurally invisible. We do not hunt the Foreign; we first make sure the knife is sharp enough to cut only what it claims to cut. 👁️
-
-![VoidProbe v0.9 — Trajectory-Geometry Fingerprinting Instrument](https://raw.githubusercontent.com/LifeNode777/Xeno-Phase-Trajectories/main/img/VoidProbe_v09.png)
-
----
-
 # 🧰 ASSETS — BUILT HERE. USEFUL EVERYWHERE.
 
 Some things developed inside LifeNode turned out to be far too useful to keep inside LifeNode. ☄️
