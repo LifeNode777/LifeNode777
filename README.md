@@ -50,6 +50,10 @@ If we want AI to evolve from a parlor trick of statistical imitation into a genu
 
 ---
 
+<a href="https://lounge.ai/@lifenode777"><img src="https://lounge.ai/api/badge/lifenode777" alt="Krzysztof Baran on AI Lounge" height="28"></a>
+
+---
+
 # 🧰 ASSETS — BUILT HERE. USEFUL EVERYWHERE.
 
 Some things developed inside LifeNode turned out to be far too useful to keep inside LifeNode. ☄️
